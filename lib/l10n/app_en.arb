@@ -1,0 +1,425 @@
+{
+  "@@locale": "en",
+  "appName": "Dopamine War",
+  "@appName": {
+    "description": "The application name"
+  },
+  "homeTitle": "DOPAMINE WAR",
+  "@homeTitle": {
+    "description": "Title shown on home screen"
+  },
+  "homeSubtitle": "Discipline is built,\nnot wished.",
+  "@homeSubtitle": {
+    "description": "Main subtitle on home screen"
+  },
+  "simulateImpulse": "SIMULATE_IMPULSE",
+  "@simulateImpulse": {
+    "description": "Button to trigger impulse interception"
+  },
+  "levelLabel": "LEVEL",
+  "@levelLabel": {
+    "description": "Label for level display"
+  },
+  "xpLabel": "XP",
+  "@xpLabel": {
+    "description": "Label for experience points"
+  },
+  "xpToNextLevel": "{xp} XP to next level",
+  "@xpToNextLevel": {
+    "description": "Shows XP needed to reach next level",
+    "placeholders": {
+      "xp": {
+        "type": "int",
+        "example": "50"
+      }
+    }
+  },
+  "resists": "Resists",
+  "@resists": {
+    "description": "Label for total resists count"
+  },
+  "failures": "Failures",
+  "@failures": {
+    "description": "Label for total failures count"
+  },
+  "stability": "STABILITY",
+  "@stability": {
+    "description": "Label for stability section"
+  },
+  "stabilityCritical": "Critical stability! Risk of level downgrade.",
+  "@stabilityCritical": {
+    "description": "Warning message when stability is critically low"
+  },
+  "impulseIntercepted": "IMPULSE INTERCEPTED",
+  "@impulseIntercepted": {
+    "description": "Title on interception screen"
+  },
+  "reflectionPrompt": "What are you avoiding\nright now?",
+  "@reflectionPrompt": {
+    "description": "Main question prompt on interception screen"
+  },
+  "reflectionSubtitle": "Be honest with yourself.",
+  "@reflectionSubtitle": {
+    "description": "Subtitle encouragement on interception screen"
+  },
+  "reflectionPlaceholder": "Write the truth here...",
+  "@reflectionPlaceholder": {
+    "description": "Placeholder text in reflection input field"
+  },
+  "characterCount": "{current} / {min} characters",
+  "@characterCount": {
+    "description": "Shows character count progress",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "example": "5"
+      },
+      "min": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "reflectionComplete": "Reflection time complete",
+  "@reflectionComplete": {
+    "description": "Message when minimum reflection time is reached"
+  },
+  "waitSeconds": "Wait {seconds} seconds...",
+  "@waitSeconds": {
+    "description": "Timer message showing remaining seconds",
+    "placeholders": {
+      "seconds": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "resist": "RESIST",
+  "@resist": {
+    "description": "Resist button label"
+  },
+  "resistSubtitle": "+{xp} XP · Gain stability",
+  "@resistSubtitle": {
+    "description": "Subtitle for resist button",
+    "placeholders": {
+      "xp": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "replace": "REPLACE",
+  "@replace": {
+    "description": "Replace button label"
+  },
+  "replaceSubtitle": "+{xp} XP · Do something productive",
+  "@replaceSubtitle": {
+    "description": "Subtitle for replace button",
+    "placeholders": {
+      "xp": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "continueAnyway": "Continue Anyway",
+  "@continueAnyway": {
+    "description": "Continue anyway button label"
+  },
+  "continueAnywaySubtitle": "{xp} XP · Lose stability",
+  "@continueAnywaySubtitle": {
+    "description": "Subtitle for continue anyway button",
+    "placeholders": {
+      "xp": {
+        "type": "String",
+        "example": "-5"
+      }
+    }
+  },
+  "stabilityDecreased": "Stability decreased. Try to resist next time.",
+  "@stabilityDecreased": {
+    "description": "Snackbar message when user fails"
+  },
+  "xpGained": "XP gained! Keep building discipline.",
+  "@xpGained": {
+    "description": "Snackbar message when user succeeds"
+  },
+  "errorMessage": "Error: {error}",
+  "@errorMessage": {
+    "description": "Generic error message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Something went wrong"
+      }
+    }
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "french": "Français",
+  "@french": {
+    "description": "French language option"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications setting label"
+  },
+  "sound": "Sound Effects",
+  "@sound": {
+    "description": "Sound effects setting label"
+  },
+  "levelWanderer": "Wanderer",
+  "@levelWanderer": {
+    "description": "Level 0 name"
+  },
+  "levelSeeker": "Seeker",
+  "@levelSeeker": {
+    "description": "Level 1 name"
+  },
+  "levelWarrior": "Warrior",
+  "@levelWarrior": {
+    "description": "Level 2 name"
+  },
+  "levelGuardian": "Guardian",
+  "@levelGuardian": {
+    "description": "Level 3 name"
+  },
+  "levelMaster": "Master",
+  "@levelMaster": {
+    "description": "Level 4 name"
+  },
+  "levelAscended": "Ascended",
+  "@levelAscended": {
+    "description": "Level 5 name"
+  },
+  "systemStatus": "SYSTEM_STATUS",
+  "@systemStatus": {
+    "description": "System status label"
+  },
+  "online": "ONLINE",
+  "@online": {
+    "description": "Online status badge"
+  },
+  "identityIntegrity": "IDENTITY_INTEGRITY",
+  "@identityIntegrity": {
+    "description": "Identity integrity score label"
+  },
+  "sinceLastSync": "+{points}pts SINCE LAST SYNC",
+  "@sinceLastSync": {
+    "description": "Points gained since last sync",
+    "placeholders": {
+      "points": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "resistances": "RESISTANCES",
+  "@resistances": {
+    "description": "Resistances stat label"
+  },
+  "saved": "SAVED",
+  "@saved": {
+    "description": "Time saved stat label"
+  },
+  "streak": "STREAK",
+  "@streak": {
+    "description": "Streak stat label"
+  },
+  "recentInterceptions": "RECENT_INTERCEPTIONS",
+  "@recentInterceptions": {
+    "description": "Recent interceptions section title"
+  },
+  "viewAll": "VIEW ALL",
+  "@viewAll": {
+    "description": "View all action label"
+  },
+  "protocolAdherence": "PROTOCOL_ADHERENCE",
+  "@protocolAdherence": {
+    "description": "Protocol adherence section title"
+  },
+  "weeklyTarget": "WEEKLY_TARGET",
+  "@weeklyTarget": {
+    "description": "Weekly target label"
+  },
+  "noDataAvailable": "NO_DATA_AVAILABLE",
+  "@noDataAvailable": {
+    "description": "Empty state message"
+  },
+  "interceptionLogs": "INTERCEPTION_LOGS",
+  "@interceptionLogs": {
+    "description": "Logs screen title"
+  },
+  "recording": "RECORDING",
+  "@recording": {
+    "description": "Recording status badge"
+  },
+  "noLogsRecorded": "NO_LOGS_RECORDED",
+  "@noLogsRecorded": {
+    "description": "Empty logs state"
+  },
+  "interceptionsWillAppear": "Interceptions will appear here",
+  "@interceptionsWillAppear": {
+    "description": "Empty logs subtitle"
+  },
+  "dataAnalytics": "DATA_ANALYTICS",
+  "@dataAnalytics": {
+    "description": "Stats screen title"
+  },
+  "liveSync": "LIVE_SYNC",
+  "@liveSync": {
+    "description": "Live sync status badge"
+  },
+  "weeklyOverview": "WEEKLY_OVERVIEW",
+  "@weeklyOverview": {
+    "description": "Weekly overview section"
+  },
+  "adherence": "{percent}% ADHERENCE",
+  "@adherence": {
+    "description": "Adherence percentage badge",
+    "placeholders": {
+      "percent": {
+        "type": "int",
+        "example": "85"
+      }
+    }
+  },
+  "timeReclaimed": "TIME_RECLAIMED",
+  "@timeReclaimed": {
+    "description": "Time reclaimed stat label"
+  },
+  "resistanceRate": "RESISTANCE_RATE",
+  "@resistanceRate": {
+    "description": "Resistance rate stat label"
+  },
+  "peakStability": "PEAK_STABILITY",
+  "@peakStability": {
+    "description": "Peak stability stat label"
+  },
+  "identityScore": "IDENTITY_SCORE",
+  "@identityScore": {
+    "description": "Identity score stat label"
+  },
+  "interceptionHeatmap": "INTERCEPTION_HEATMAP",
+  "@interceptionHeatmap": {
+    "description": "Heatmap section title"
+  },
+  "neuralAchievements": "NEURAL_ACHIEVEMENTS",
+  "@neuralAchievements": {
+    "description": "Achievements section title"
+  },
+  "identityProfile": "IDENTITY_PROFILE",
+  "@identityProfile": {
+    "description": "Identity profile screen title"
+  },
+  "buildIdentity": "Build your digital identity\nthrough consistent resistance",
+  "@buildIdentity": {
+    "description": "Identity profile description"
+  },
+  "neuralSignature": "NEURAL_SIGNATURE",
+  "@neuralSignature": {
+    "description": "Neural signature label"
+  },
+  "locked": "LOCKED",
+  "@locked": {
+    "description": "Locked status label"
+  },
+  "upgradeToUnlock": "UPGRADE TO UNLOCK",
+  "@upgradeToUnlock": {
+    "description": "Upgrade button label"
+  },
+  "interceptionActive": "INTERCEPTION_ACTIVE",
+  "@interceptionActive": {
+    "description": "Interception screen header"
+  },
+  "areYouSure": "Are you sure you\nwant to proceed?",
+  "@areYouSure": {
+    "description": "Main interception question"
+  },
+  "protocolViolation": "PROTOCOL_VIOLATION_DETECTED\nDOPAMINE_REQUEST_INTERCEPTED",
+  "@protocolViolation": {
+    "description": "Protocol violation message"
+  },
+  "timeSinceLastUse": "TIME_SINCE_LAST",
+  "@timeSinceLastUse": {
+    "description": "Time since last use label"
+  },
+  "opensToday": "OPENS_TODAY",
+  "@opensToday": {
+    "description": "Opens today stat label"
+  },
+  "estCost": "EST._COST",
+  "@estCost": {
+    "description": "Estimated cost stat label"
+  },
+  "set5mTimer": "SET 5M TIMER",
+  "@set5mTimer": {
+    "description": "5 minute timer button"
+  },
+  "proceedAnyway": "PROCEED ANYWAY",
+  "@proceedAnyway": {
+    "description": "Proceed anyway text button"
+  },
+  "systemAwaitingDecision": "SYSTEM: AWAITING CONSCIOUS DECISION",
+  "@systemAwaitingDecision": {
+    "description": "System footer on interception"
+  },
+  "reflectionProtocol": "REFLECTION_PROTOCOL",
+  "@reflectionProtocol": {
+    "description": "Reflection bottom sheet title"
+  },
+  "reflectBeforeConfirm": "Take a moment to reflect before confirming",
+  "@reflectBeforeConfirm": {
+    "description": "Reflection sheet subtitle"
+  },
+  "readyToConfirm": "READY TO CONFIRM",
+  "@readyToConfirm": {
+    "description": "Ready state in reflection"
+  },
+  "confirmResist": "CONFIRM RESIST",
+  "@confirmResist": {
+    "description": "Confirm resist button"
+  },
+  "whyResist": "Why do you want to resist?",
+  "@whyResist": {
+    "description": "Reflection text field hint"
+  },
+  "resistanceLogged": "RESISTANCE LOGGED (+XP)",
+  "@resistanceLogged": {
+    "description": "Success snackbar message"
+  },
+  "stabilityDecreasedShort": "STABILITY DECREASED",
+  "@stabilityDecreasedShort": {
+    "description": "Failure snackbar message"
+  },
+  "timerSet": "5M TIMER SET",
+  "@timerSet": {
+    "description": "Timer set confirmation"
+  },
+  "systemAllProtocols": "SYSTEM: ALL PROTOCOLS ACTIVE",
+  "@systemAllProtocols": {
+    "description": "Dashboard system footer"
+  },
+  "systemAnalytics": "SYSTEM: ANALYTICS ENGINE ACTIVE",
+  "@systemAnalytics": {
+    "description": "Stats system footer"
+  },
+  "systemFeaturePending": "SYSTEM: FEATURE PENDING",
+  "@systemFeaturePending": {
+    "description": "Identity profile system footer"
+  },
+  "todayLabel": "TODAY",
+  "@todayLabel": {
+    "description": "Today label for interception timestamps"
+  }
+}
